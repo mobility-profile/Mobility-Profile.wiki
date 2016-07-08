@@ -1,1 +1,6 @@
-Welcome to the Ohtuprojekti wiki!
+## Welcome to the Mobility Profile wiki!
+
+Mobility Profile is an app that predicts the user's most likely next trip based on collected user data. This data includes calendar events, previously travelled trips and GPS tracking.
+
+Mobility Profile is only used to calculate likely trips and store collected data. Mobility Profile can be integrated to existing navigation applications with minimal changes.  
+When the user opens the navigation app, the most likely next trip is requested from Mobility Profile in background and is prefilled in the search box. The user can then either accept the suggestion or type in the correct destination. This information is send back to Mobility Profile to make future suggestions more accurate.
