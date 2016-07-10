@@ -5,5 +5,5 @@ This is documentation for developers. Here you can find instructions on how to i
 
 ## Usage
 
-You can use the Mobility Profile API to transmit messages between your application and Mobility Profile. The API receives destination suggestions from Mobility Profile and sends back destinations the user accepted or typed in to make further suggestions more accurate.
+You can use the Mobility Profile API to transmit messages between your application and Mobility Profile. The API receives route suggestions from Mobility Profile and sends back destinations the user accepted or typed in to make further suggestions more accurate.
 
