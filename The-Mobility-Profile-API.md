@@ -13,4 +13,55 @@ The Mobility Profile API works in the following way:
 > Once the user has either accepted the destination or typed in a different one, it is send to Mobility Profile via the Mobility Profile API.
 
 ## Getting Started
- 
+
+First, download Mobility Profile API from the [repository](https://github.com/ZMaster13/Mobility-Profile-API) and add it to your application.
+
+Here is a simple example how you can then use it in your application:
+
+```java
+// Your MainActivity should override MobilityProfileApp
+public class ExampleActivity extends MobilityProfileApp {
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // This method should be called on your activity's onCreate() method before making any
+        // requests to the Mobility Profile. You can use AbstractMessageListener to handle the
+        // events or make your own class that implements the MessageListener.
+        setMessageListener(new AbstractMessageListener() {
+            @Override
+            public void onConnect() {
+                // We got connected to the Mobility Profile, just request the most likely next
+                // destination.
+                mobilityProfile.requestMostLikelyDestination();
+            }
+
+            @Override
+            public void onGetMostLikelyDestination(String destination) {
+                // Mobility Profile responded to our request and sent the most probable next
+                // destination. Just put the destination to your journey planner's destination
+                // field or suggest it to the user in some other way.
+            }
+
+            // There are more methods for handling the events, check MessageListener's javadoc for
+            // more information.
+        });
+    }
+    
+    public void searchTrip() {
+        // Some journey planner application logic.
+        // ...
+
+        // When the user has searched for a trip, we should send information about it to the
+        // MobilityProfile so future suggestions can be more accurate.
+        mobilityProfile.sendUsedDestination("Used destination");
+    }
+}
+```
+
+There are few important things to note:
+* MainActivity needs to extends MobilityProfileApp.
+* setMessageListener should be called from the activity's onCreate() method.
+* Requests to the Mobility Profile can be called from the mobilityProfile object that is inherited from the MobilityProfileApp.
+* When the user has searched for a trip, you should send information about it to the Mobility Profile so future suggestions can be more accurate (even if the trip was what Mobility Profile originally suggested). Use `mobilityProfile.sendUsedDestination(string)` for that.
