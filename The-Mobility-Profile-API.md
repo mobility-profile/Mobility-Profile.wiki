@@ -19,7 +19,7 @@ First, download Mobility Profile API from the [repository](https://github.com/ZM
 Here is a simple example how you can then use it in your application:
 
 ```java
-// Your MainActivity should override MobilityProfileApp
+// Your MainActivity should extend MobilityProfileApp
 public class ExampleActivity extends MobilityProfileApp {
     @Override
     public void onCreate(Bundle savedInstanceState) {
