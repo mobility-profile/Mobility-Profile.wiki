@@ -1,6 +1,8 @@
 # User Manual
 
-To use Mobility Profile, download the latest apk from the repository and install it to your device. You will also need a journey planner that supports using Mobility Profile for route suggestions.
+To use Mobility Profile, download the latest apk from the repository's [releases](https://github.com/ZMaster13/Ohtuprojekti/releases) and install it to your device. You will also need a journey planner that supports using Mobility Profile for route suggestions. You can download an android app that uses a modified version of hsl's digitransit [from here](https://github.com/ZMaster13/Mobility-Profile-API/releases).
+
+## Permissions
 
 When you first open the application you should give it the permissions you would like it to have.
 * GPS allows Mobility Profile to track your current location and make suggestions based on where you have been.
