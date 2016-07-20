@@ -19,7 +19,7 @@ First, download Mobility Profile API from the [repository](https://github.com/ZM
 Here is a simple example how you can then use it in your application:
 
 ```java
-// Your MainActivity should extend MobilityProfileApp
+// Your Activity should extend MobilityProfileApp
 public class ExampleActivity extends MobilityProfileApp {
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -44,18 +44,24 @@ public class ExampleActivity extends MobilityProfileApp {
                 // field or suggest it to the user in some other way.
             }
 
+            @Override
+            public void onGetListOfMostLikelyDestinations(ArrayList<String> destinations) {
+                // Mobility Profile responded to our request and sent a list of the most probable next
+                // destinations. Suggest destinations to the user in a pop up list or in some other way.
+            }
+
             // There are more methods for handling the events, check MessageListener's javadoc for
             // more information.
         });
     }
-    
+
     public void searchTrip() {
         // Some journey planner application logic.
         // ...
 
         // When the user has searched for a trip, we should send information about it to the
         // MobilityProfile so future suggestions can be more accurate.
-        mobilityProfile.sendUsedDestination("Used destination");
+        mobilityProfile.sendUsedRoute("Start location", "Used destination");
     }
 }
 ```
@@ -65,3 +71,4 @@ There are few important things to note:
 * setMessageListener should be called from the activity's onCreate() method.
 * Requests to the Mobility Profile can be called from the mobilityProfile object that is inherited from the MobilityProfileApp.
 * When the user has searched for a trip, you should send information about it to the Mobility Profile so future suggestions can be more accurate (even if the trip was what Mobility Profile originally suggested). Use `mobilityProfile.sendUsedDestination(string)` for that.
+* You can create multiple activities that all extends MobilityProfileApp.
