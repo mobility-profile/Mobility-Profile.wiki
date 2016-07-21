@@ -14,7 +14,7 @@ The Mobility Profile API works in the following way:
 
 ## Getting Started
 
-First, download Mobility Profile API from the [repository](https://github.com/ZMaster13/Mobility-Profile-API) and add it to your application.
+First, download the latest mobility-profile-api.jar from the [repository](https://github.com/ZMaster13/Mobility-Profile-API/releases) and add it to your application as a library module.
 
 Here is a simple example how you can then use it in your application:
 
