@@ -61,7 +61,7 @@ public class ExampleActivity extends MobilityProfileApp {
 
         // When the user has searched for a trip, we should send information about it to the
         // MobilityProfile so future suggestions can be more accurate.
-        mobilityProfile.sendUsedRoute("Start location", "Used destination");
+        mobilityProfile.sendSearchedRoute("Start location", "Used destination");
     }
 }
 ```
@@ -70,5 +70,5 @@ There are few important things to note:
 * MainActivity needs to extends MobilityProfileApp.
 * setMessageListener should be called from the activity's onCreate() method.
 * Requests to the Mobility Profile can be called from the mobilityProfile object that is inherited from the MobilityProfileApp.
-* When the user has searched for a trip, you should send information about it to the Mobility Profile so future suggestions can be more accurate (even if the trip was what Mobility Profile originally suggested). Use `mobilityProfile.sendUsedDestination(string)` for that.
+* When the user has searched for a trip, you should send information about it to the Mobility Profile so future suggestions can be more accurate (even if the trip was what Mobility Profile originally suggested). Use `mobilityProfile.sendSearchedRoute(startLocation, destination)` for that.
 * You can create multiple activities that all extends MobilityProfileApp.
