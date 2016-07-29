@@ -40,7 +40,7 @@ public class ExampleActivity extends MobilityProfileApp {
             @Override
             public void onConnect() {
                 // We got connected to Mobility Profile, just request a list of suggested
-                // destinations. Note that this method is used for trips inside a city (or
+                // destinations. Note that this method is used for trips inside a city (or a
                 // metropolis).
                 mobilityProfile.requestIntraCitySuggestions();
 
@@ -102,7 +102,7 @@ public class ExampleActivity extends MobilityProfileApp {
 }
 ```
 
-There are few important things to note:
+There are a few important things to note:
 * Activity needs to extends MobilityProfileApp.
 * setMessageListener should be called from the activity's onCreate() method.
 * Requests to Mobility Profile can be called from the mobilityProfile object that is inherited from MobilityProfileApp.
