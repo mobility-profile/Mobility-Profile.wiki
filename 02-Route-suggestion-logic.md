@@ -16,3 +16,5 @@ MobilityProfile saves previously searched routes to the database. It can search 
 ## Visits
 
 MobilityProfile can track the user and suggest destinations based on previous visits. It takes current time in consideration and suggests destinations the user has visited at around the same time in the past.
+
+MobilityProfile can also cluster GPS data to find locations the user visits frequently. Destinations can be suggested based on where the user has gone from this location in similar circumstances in the past, including current location and two previous locations.
