@@ -4,7 +4,7 @@ This documentation is for developers. Here you can find instructions on how to i
 
 [Repository for the Mobility Profile API.](https://github.com/ZMaster13/Mobility-Profile-API)
 
-## Usage
+## Overview
 
 Mobility Profile is a background process that your journey planner application connects to. You can technically write your own code for communicating with Mobility Profile, but Mobility Profile API provides a much easier and simpler way for doing so.
 
