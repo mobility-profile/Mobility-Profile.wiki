@@ -1,4 +1,4 @@
-# Commumnicating with Mobility Profile
+# Communicating with Mobility Profile
 
 This is developer documentation about all the messages you can send to Mobility Profile. All these methods can be called from mobilityProfile-object that is inherited from MobilityProfileApp.
 
