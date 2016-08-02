@@ -38,7 +38,7 @@ Like above, but instead of a list, this method gives just the first suggestion. 
 
 **`onNoSuggestions()`**
 
-This method is called when Mobility Profile got our request but didn't have any valid suggestions available. If this method is called, neither one of onSuggestionsResponse-methods will be called.
+This method is called when Mobility Profile got our request but didn't have any valid suggestions available. If this method is called, neither one of onSuggestionsResponse methods will be called.
 
 ***
 
