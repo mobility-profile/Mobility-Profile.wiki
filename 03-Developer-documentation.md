@@ -2,11 +2,11 @@
 
 This documentation is for developers. Here you can find instructions on how to integrate Mobility Profile to your journey planner application.
 
-[Repository for the Mobility Profile API.](https://github.com/ZMaster13/Mobility-Profile-API)
+[Repository for Mobility Profile API.](https://github.com/ZMaster13/Mobility-Profile-API)
 
 ## Overview
 
-Mobility Profile is a background process that your journey planner application connects to. You can technically write your own code for communicating with Mobility Profile, but Mobility Profile API provides a much easier and simpler way for doing so.
+Mobility Profile is a background process that your journey planner application connects to. You can technically write your own code for communicating with Mobility Profile, but [Mobility Profile API](https://github.com/ZMaster13/Mobility-Profile-API) provides a much easier and simpler way for doing so.
 
 When the user opens a jorney planner that is integrated to Mobility Profile, it immidiately starts connecting to it. Once connected, the journey planner can start sending suggestion requests to Mobility Profile, which calculates the best suggestions and sends them back to the journey planner. Those suggestions can then be filled in automatically in the search box or suggested to the user in some other way. When the user has searched for a trip, information about it will be sent to Mobility Profile so that it can then improve further suggestions.
 
