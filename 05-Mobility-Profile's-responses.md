@@ -14,7 +14,7 @@ This method is called when we get connected to Mobility Profile. After this meth
 
 ***
 
-**`onDisconnect`**
+**`onDisconnect()`**
 
 This method is called when we get disconnected from Mobility Profile. If this is called when your journey planner is running, it probably means Mobility Profile's process was killed.
 
