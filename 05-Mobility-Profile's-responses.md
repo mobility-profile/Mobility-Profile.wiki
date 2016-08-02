@@ -42,12 +42,12 @@ This method is called when Mobility Profile got our request but didn't have any 
 
 ***
 
-**`onUnknownRequest`**
+**`onUnknownRequest()`**
 
 This method is called when we send an unknown code to Mobility Profile. This basically means the user is using an incompatible version of Mobility Profile that doesn't support the request we made. You can suggest the user to update their Mobility Profile or just ignore this completely.
 
 ***
 
-**`onUnknownResponse`**
+**`onUnknownResponse()`**
 
 This method is called when Mobility Profile sends us an unknown code. This means your journey planner doesn't support the latest version of Mobility Profile or the user hasn't updated to the latest version.
