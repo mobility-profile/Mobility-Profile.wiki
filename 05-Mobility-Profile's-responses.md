@@ -1,6 +1,6 @@
 # Mobility Profile's reponses
 
-This is developer documentation about responses Mobility Profile sends to your journey planner and how they differ.
+This is developer documentation about responses Mobility Profile sends to your journey planner.
 
 ## Initializing the message listener
 
