@@ -1,6 +1,6 @@
 # User Manual
 
-To use Mobility Profile, download the latest apk from the repository's [releases](https://github.com/ZMaster13/Ohtuprojekti/releases) and install it to your device. You will also need a journey planner that supports using Mobility Profile for route suggestions. You can download an android app that uses a modified version of hsl's digitransit [from here](https://github.com/ZMaster13/Mobility-Profile-API/releases).
+To use Mobility Profile, download it from [google play](https://play.google.com/store/apps/details?id=fi.ohtu.mobilityprofile) and install it to your device. You will also need a journey planner that supports using Mobility Profile for route suggestions. You can download an android app that uses a modified version of hsl's digitransit [from here](https://github.com/ZMaster13/Mobility-Profile-API/releases).
 
 ## Permissions
 
