@@ -17,6 +17,8 @@ Using Mobility Profile requires the user to give your journey planner a permissi
 <uses-permission android:name="fi.ohtu.permission.MOBILITY_PROFILE" />
 ```
 
+Note that if you are targeting API level 23 or higher you also need to [request the permission at run time](https://developer.android.com/training/permissions/requesting.html).
+
 ## Getting Started
 
 First, download the latest mobility-profile-api.jar from the [repository](https://github.com/ZMaster13/Mobility-Profile-API/releases) and add it to your application as a library module.
