@@ -1,4 +1,4 @@
-# Mobility Profile's reponses
+# Mobility Profile's responses
 
 This is developer documentation about responses Mobility Profile sends to your journey planner.
 
