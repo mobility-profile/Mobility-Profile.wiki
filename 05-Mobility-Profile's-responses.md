@@ -24,9 +24,17 @@ These methods are called regardless of whether you requested inter city or intra
 
 ***
 
-**`onSuggestionsResponse(String suggestion)`**
+**`onSuggestionsResponse(String suggestions)`**
 
-This method is called when Mobility Profile responds to our request and sends us a JsonArray of suggestions as String. The JsonArray will always contain at least one valid suggestions. If there were no valid suggestions available, onNoSuggestions() is called instead.
+This method is called when Mobility Profile responds to our request and sends us a list of suggestions. Suggestions are given as a JsonArray. The JsonArray will always contain at least one valid suggestion. If there were no suggestions available, onNoSuggestions() is called instead. Note that this method and the method below will always be called at the same time, so you can choose which one you want to use.
+
+***
+
+***
+
+**`onSuggestionsResponse(List<Suggestion> suggestions)`**
+
+Same as the method above, but instead of a JsonArray, this method gives suggestions as a list of suggestion objects. If there were no suggestions available, onNoSuggestions() is called instead. Note that this method and the method above will always be called at the same time, so you can choose which one you want to use.
 
 ***
 
