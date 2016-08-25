@@ -14,7 +14,7 @@ Contains classes for creating location data objects, including
 
 - _CalendarTag_ (key-value pairs used for converting calendar event locations to actual addresses)
 - _Coordinate_ (location coordinates)
-- _GpsPoint_ (location points when tracking the user's movements)
+- _GpsPoint_ (location points created when tracking the user's movements)
 - _InterCitySearch_ (route searches the user has made between cities)
 - _Place_ (locations the user has visited, clusterized from _GpsPoints_)
 - _RouteSearch_ (route searches the user has made within cities)
