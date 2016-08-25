@@ -16,11 +16,11 @@ Contains classes for creating location data objects, including
 - _Coordinate_ (location coordinates)
 - _GpsPoint_ (location points when tracking the user's movements)
 - _InterCitySearch_ (route searches the user has made between cities)
-- _Place_ (locations the user has visited, clusterized from GpsPoints)
+- _Place_ (locations the user has visited, clusterized from _GpsPoints_)
 - _RouteSearch_ (route searches the user has made within cities)
 - _StartLocation_ (starting locations created when creating suggestions)
 - _TransportMode_ (transport modes)
-- _Visit_ (visiting times to Places)
+- _Visit_ (visiting times to _Places)_
 
 
 ### Package 'remoteconnection'
