@@ -4,10 +4,12 @@ The contents of the packages are explained and the most important classes mentio
 
 **MainActivity** in root package is run when the application is lauched.
 
-## Package 'data'
+
+### Package 'data'
 Contains classes for saving and inserting location data to/from the database.
 
-## Package 'domain'
+
+### Package 'domain'
 Contains classes for creating location data objects, including
 
 - _CalendarTag_ (key-value pairs used for converting calendar event locations to actual addresses)
@@ -20,13 +22,15 @@ Contains classes for creating location data objects, including
 - _TransportMode_ (transport modes)
 - _Visit_ (visiting times to Places)
 
-## Package 'remoteconnection'
+
+### Package 'remoteconnection'
 Contains classes for inter-app communication.
 
 **RequestHandler**
 Used for processing incoming messages from other applications.
 
-## Package 'suggestions'
+
+### Package 'suggestions'
 Contains classes for calculating destination suggestions.
 
 **Suggestion**
@@ -38,14 +42,18 @@ Collects and creates lists of destination suggestions from all the _SuggestionSo
 **SuggestionSource**
 An interface for all suggestion types.
 
-## Package 'suggestions/sources'
+
+### Package 'suggestions/sources'
 Contains classes for calculating suggestions from different sources. All classes implement _SuggestionSource_.
 
-## Package 'suggestions/locationHistory'
+
+### Package 'suggestions/locationHistory'
 Contains classes for clustering _GpsPoints_ and creating _Places_ from clusters.
 
-## Package 'ui'
+
+### Package 'ui'
 Contains classes for creating the user interface of Mobility Profile.
 
-## Package 'util'
+
+### Package 'util'
 Contains classes for miscellaneous tasks.
