@@ -18,3 +18,7 @@ MobilityProfile saves previously searched routes to the database. It can search 
 MobilityProfile can track the user and suggest destinations based on previous visits to locations.
 
 MobilityProfile clusters GPS data to find locations the user visits frequently. Destinations can be suggested based on where the user has gone in similar circumstances in the past, including current location and two previous locations.
+
+## Favourites
+
+Users can add their favourite places to MobilityProfile and receive destination suggestions based on them. MobilityProfile also suggests frequently visited places (based on tracking) which can be favourited by the user. These suggestions show up in the favourites list in the MobilityProfile app.
