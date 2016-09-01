@@ -6,7 +6,7 @@ The contents of the packages are explained and the most important classes mentio
 
 <br>
 ## Package 'data'
-Contains classes for saving and inserting location data to/from the database.
+Contains classes for saving and reading location data to/from the database.
 
 <br>
 ## Package 'domain'
