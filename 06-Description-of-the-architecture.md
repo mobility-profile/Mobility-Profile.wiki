@@ -1,8 +1,8 @@
 
-A quick guide for help getting familiar with the strucure of Mobility Profile. 
+A quick guide for help getting familiar with the structure of Mobility Profile. 
 The contents of the packages are explained and the most important classes mentioned.
 
-**MainActivity** in root package is run when the application is lauched.
+**MainActivity** in root package is run when the application is launched.
 
 <br>
 ## Package 'data'
@@ -12,15 +12,13 @@ Contains classes for saving and inserting location data to/from the database.
 ## Package 'domain'
 Contains classes for creating location data objects, including
 
-- _CalendarTag_ (key-value pairs used for converting calendar event locations to actual addresses)
 - _Coordinate_ (location coordinates)
 - _GpsPoint_ (location points created when tracking the user's movements)
-- _InterCitySearch_ (route searches the user has made between cities)
 - _Place_ (locations the user has visited, clusterized from _GpsPoints_)
-- _RouteSearch_ (route searches the user has made within cities)
+- _RouteSearch_ (route searches the user has made)
 - _StartLocation_ (starting locations created when creating suggestions)
 - _TransportMode_ (transport modes)
-- _Visit_ (visiting times to _Places)_
+- _Visit_ (visiting times to _Places_)
 
 <br>
 ## Package 'remoteconnection'
